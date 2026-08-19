@@ -1,0 +1,18 @@
+{
+  "name": "@ts-forum/api-client",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test --pass-with-no-tests"
+  },
+  "dependencies": {
+    "@ts-forum/shared": "workspace:*",
+    "alova": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
