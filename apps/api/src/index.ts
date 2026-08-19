@@ -1,6 +1,9 @@
-import { app } from "./app";
-import { env } from "./config/env";
+import { app } from "./app"
+import { env } from "./config/env"
+import { configureSnowflake } from "./model"
 
-app.listen(env.port);
+configureSnowflake(env.snowflake)
 
-console.log(`TS Forum API is running at http://localhost:${env.port}`);
+app.listen(env.port)
+
+console.log(`TS Forum API is running at http://localhost:${env.port}`)

@@ -1,18 +1,23 @@
 {
-  "name": "ts-forum",
-  "private": true,
-  "packageManager": "bun@1.3.14",
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
-  "scripts": {
-    "dev": "bun run --parallel --filter './apps/*' dev",
-    "dev:api": "bun --filter @ts-forum/api dev",
-    "dev:web": "bun --filter @ts-forum/web dev",
-    "dev:admin": "bun --filter @ts-forum/admin dev",
-    "build": "bun run --sequential --filter '*' build",
-    "typecheck": "bun run --sequential --filter '*' typecheck",
-    "test": "bun run --sequential --filter '*' test"
-  }
+    "name": "ts-forum",
+    "private": true,
+    "packageManager": "bun@1.3.14",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "scripts": {
+        "dev": "bun run --parallel --filter './apps/*' dev",
+        "dev:api": "bun --filter @ts-forum/api dev",
+        "dev:web": "bun --filter @ts-forum/web dev",
+        "dev:admin": "bun --filter @ts-forum/admin dev",
+        "build": "bun run --sequential --filter '*' build",
+        "typecheck": "bun run --sequential --filter '*' typecheck",
+        "test": "bun run --sequential --filter '*' test",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "devDependencies": {
+        "prettier": "^3.9.6"
+    }
 }

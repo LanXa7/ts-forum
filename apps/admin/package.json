@@ -1,24 +1,24 @@
 {
-  "name": "@ts-forum/admin",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "vite --host 127.0.0.1 --port 5174",
-    "build": "vue-tsc -b && vite build",
-    "typecheck": "vue-tsc -b",
-    "test": "bun test --pass-with-no-tests"
-  },
-  "dependencies": {
-    "@ts-forum/api-client": "workspace:*",
-    "pinia": "latest",
-    "vue": "latest",
-    "vue-router": "^4.6.3"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-vue": "latest",
-    "typescript": "^5.9.3",
-    "unplugin-vue-router": "latest",
-    "vite": "latest",
-    "vue-tsc": "latest"
-  }
+    "name": "@ts-forum/admin",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite --host 127.0.0.1 --port 5174",
+        "build": "vue-tsc -b && vite build",
+        "typecheck": "vue-tsc -b",
+        "test": "bun test --pass-with-no-tests"
+    },
+    "dependencies": {
+        "@ts-forum/api-client": "workspace:*",
+        "pinia": "latest",
+        "vue": "latest",
+        "vue-router": "^4.6.3"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "latest",
+        "typescript": "^5.9.3",
+        "unplugin-vue-router": "latest",
+        "vite": "latest",
+        "vue-tsc": "latest"
+    }
 }

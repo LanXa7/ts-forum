@@ -1,13 +1,18 @@
 {
-  "extends": "../../tsconfig.base.json",
-  "compilerOptions": {
-    "baseUrl": ".",
-    "composite": true,
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "paths": {
-      "@/*": ["src/*"]
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "baseUrl": ".",
+        "composite": true,
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "paths": {
+            "@/*": ["src/*"]
+        },
+        "types": ["vite/client", "unplugin-vue-router/client"]
     },
-    "types": ["vite/client", "unplugin-vue-router/client"]
-  },
-  "include": ["src/**/*.ts", "src/**/*.vue", "vite.config.ts", "typed-router.d.ts"]
+    "include": [
+        "src/**/*.ts",
+        "src/**/*.vue",
+        "vite.config.ts",
+        "typed-router.d.ts"
+    ]
 }

@@ -1,24 +1,36 @@
 {
-  "name": "@ts-forum/api",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "bun --watch src/index.ts",
-    "start": "bun src/index.ts",
-    "build": "bun build src/index.ts --outdir dist --target bun",
-    "typecheck": "tsc --noEmit",
-    "test": "bun test"
-  },
-  "dependencies": {
-    "@elysiajs/cors": "latest",
-    "@elysiajs/swagger": "latest",
-    "@ts-forum/shared": "workspace:*",
-    "elysia": "latest",
-    "@ts-grm/core": "latest",
-    "@ts-grm/sql": "latest"
-  },
-  "devDependencies": {
-    "@types/bun": "latest",
-    "typescript": "^5.9.3"
-  }
+    "name": "@ts-forum/api",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "bun --watch src/index.ts",
+        "start": "bun src/index.ts",
+        "build": "bun build src/index.ts --outdir dist --target bun",
+        "typecheck": "tsc --noEmit",
+        "test": "bun test"
+    },
+    "dependencies": {
+        "@elysia/bearer": "latest",
+        "@elysiajs/cors": "latest",
+        "@elysia/openapi": "latest",
+        "@ts-forum/shared": "workspace:*",
+        "elysia": "latest",
+        "@ts-grm/core": "^0.0.4",
+        "@ts-grm/sql": "^0.0.4",
+        "@timondev/snowflakes": "^1.0.4",
+        "arktype": "latest",
+        "coniglio": "latest",
+        "dotenv": "latest",
+        "ioredis": "latest",
+        "nodemailer": "latest",
+        "pg": "latest",
+        "pino": "latest",
+        "pino-pretty": "latest"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "@types/nodemailer": "latest",
+        "tsx": "latest",
+        "typescript": "^7.0.2"
+    }
 }
