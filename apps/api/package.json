@@ -13,7 +13,9 @@
     "@elysiajs/cors": "latest",
     "@elysiajs/swagger": "latest",
     "@ts-forum/shared": "workspace:*",
-    "elysia": "latest"
+    "elysia": "latest",
+    "@ts-grm/core": "latest",
+    "@ts-grm/sql": "latest"
   },
   "devDependencies": {
     "@types/bun": "latest",
