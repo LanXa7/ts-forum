@@ -9,3 +9,4 @@ dist/
 .vscode/
 coverage/
 *.tsbuildinfo
+/.codex/config.toml
